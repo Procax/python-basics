@@ -1,0 +1,17 @@
+# Sub-projects to exclude
+ai-stock-predictor/
+project-management-api/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# IDE / Editor files
+.vscode/
+.idea/
+
